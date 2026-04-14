@@ -22,8 +22,6 @@ For diagrams with 13+ services, increase spacing:
 
 ## Edge Routing
 
-Study `example-event-driven.drawio` and `example-complex-platform.drawio` for correct edge routing patterns.
-
 **Basic rules:**
 
 - Use `edgeStyle=orthogonalEdgeStyle` for right-angle connectors
@@ -43,7 +41,10 @@ Study `example-event-driven.drawio` and `example-complex-platform.drawio` for co
 - Create clean L-shaped (2 waypoints) or U-shaped (3 waypoints) paths
 - Route waypoints through clear lanes between container rows/columns
 - Example: To route from Lambda (right side) around to DynamoDB (below), exit right then create a vertical lane: `exit=(1,0.25)` -> waypoint at (x_far_right, y_lambda) -> waypoint at (x_far_right, y_dynamo) -> enters DynamoDB from right
-- See the edge patterns in `example-event-driven.drawio` for real examples with 2-3 waypoints per edge
+
+  ```
+  Lambda (x=600, y=300) ──right──> wp(x=800, y=300) ──down──> wp(x=800, y=500) ──left──> DynamoDB (x=600, y=500)
+  ```
 
 ## Handling Overlaps
 
@@ -87,13 +88,14 @@ For complex diagrams (7+ services or multiple branching paths):
 
 ## Layout Sizing Reference
 
-| Element                | Width     | Height   |
-| ---------------------- | --------- | -------- |
-| Service icon           | 78        | 78       |
-| Small resource icon    | 48        | 48       |
-| Text label             | varies    | 20       |
-| VPC group (typical)    | 800-1200  | 500-800  |
-| Subnet group (typical) | 350-550   | 400-700  |
-| AZ group (typical)     | 380-580   | 420-720  |
-| Region group (typical) | 900-1400  | 600-900  |
-| AWS Cloud group        | 1000-1500 | 700-1000 |
+| Element                     | Width     | Height   |
+| --------------------------- | --------- | -------- |
+| Service icon (in container) | 48        | 48       |
+| Service group container     | 120       | 120      |
+| Small resource icon         | 48        | 48       |
+| Text label                  | varies    | 20       |
+| VPC group (typical)         | 800-1200  | 500-800  |
+| Subnet group (typical)      | 350-550   | 400-700  |
+| AZ group (typical)          | 380-580   | 420-720  |
+| Region group (typical)      | 900-1400  | 600-900  |
+| AWS Cloud group             | 1000-1500 | 700-1000 |

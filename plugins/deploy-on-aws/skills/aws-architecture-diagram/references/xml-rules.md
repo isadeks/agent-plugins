@@ -54,6 +54,7 @@ The `x` value controls position along the edge (-1 = source, 0 = midpoint, 1 = t
 ## Edges
 
 - **Always connect edges to service icons**, not to container/group shapes. Target the icon cell ID.
+- **Exception — external actors**: Edges to/from Users/client containers connect to the **container** cell, not the icon inside it (the icon has `value=""` and is decorative only).
 - Use `exitX`/`exitY` and `entryX`/`entryY` (0-1) to control connection sides. Spread connections across different sides.
 - **Leave room for arrowheads**: At least 20px straight segment before target and after source.
 - Add explicit **waypoints** (`<Array as="points"><mxPoint x="X" y="Y"/></Array>`) when edges would overlap.
@@ -82,7 +83,7 @@ The `x` value controls position along the edge (-1 = source, 0 = midpoint, 1 = t
 
 ## External Actors
 
-Users/clients MUST be in a visible container (`fillColor=#f5f5f5`) with adaptive stroke. Icon `value=""`, label on the container. Edges connect to the container, not the icon. NEVER use `shape=actor`. See `xml-templates-structure.md`.
+Users/clients MUST be in a visible container (`fillColor=#f5f5f5`) with adaptive stroke. Icon `value=""`, label on the container. **Edges connect to the container, not the icon** (exception to the general "connect to icon" rule — the icon is purely decorative with `value=""`). NEVER use `shape=actor`. See `xml-templates-structure.md`.
 
 **Placement rule**: External actors MUST be placed BELOW the title block (y >= 140). Vertically align with the top of the AWS Cloud group so the edge to the first service runs horizontally.
 

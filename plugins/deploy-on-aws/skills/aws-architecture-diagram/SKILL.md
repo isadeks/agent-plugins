@@ -216,7 +216,7 @@ Each diagram gets a **descriptive filename** in kebab-case, placed in `./docs/` 
 - ALWAYS wrap XML in `<mxfile><diagram><mxGraphModel>` — not bare `<mxGraphModel>`
 - ALWAYS include cells id="0" and id="1" as root and default layer
 - ALWAYS use `resourceIcon;resIcon=` style for main service icons
-- ALWAYS set `container=1;pointerEvents=0;` on group shapes
+- ALWAYS set `container=1;pointerEvents=0;` on group shapes — **EXCEPT Region groups which MUST use `container=0`** (decoration-only; services inside still use `parent="aws-cloud"` with absolute coords)
 - ALWAYS validate edge source/target IDs reference existing cells
 - ALWAYS include a title block at the top of every diagram
 - ALWAYS place 48x48 service icons inside colored category containers
