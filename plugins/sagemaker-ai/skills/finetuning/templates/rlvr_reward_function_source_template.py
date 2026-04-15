@@ -202,7 +202,7 @@ def reward_function(sample: Dict[str, Any], index: int) -> Dict[str, Any]:
     # ========================================================================
     # SECTION 7: Return output
     # ========================================================================
-    # TODO: UPDATE the return statement to return YOUR outout
+    # TODO: UPDATE the return statement to return YOUR output
     # UPDATE the key before creating the evaluator
     # Note the below lines of code are examples and will not work for your use case
     # You MUST update them to match YOUR use case
