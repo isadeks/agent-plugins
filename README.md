@@ -318,7 +318,31 @@ Having issues with plugin installation or usage? See our [troubleshooting guide]
 
 Big shout out to our awesome contributors! Thank you for making this project better!
 
-Contributions of all kinds are welcome! Check out our [contributor guide](./CONTRIBUTING.md) for more information.
+Contributions of all kinds are welcome! See the full [contributing guide](./CONTRIBUTING.md) for details.
+
+### Quick start
+
+1. **Fork** the repository and clone your fork locally.
+2. **Install tools** — this project uses [mise](https://mise.jdx.dev/): run `mise install` from the repo root.
+3. **Make your changes** — focus on the specific improvement you are contributing.
+4. **Build and validate** — run `mise run build` (lint + format check + security scans) before committing.
+5. **Open a pull request** against `main` with a clear description of the change.
+
+### RFCs for new plugins and major changes
+
+Before building a new plugin or making a major change, open an [RFC issue](https://github.com/awslabs/agent-plugins/issues) first. This gives maintainers and the community a chance to review the proposal before you invest significant time.
+
+### Reporting bugs and requesting features
+
+Use the [GitHub issue tracker](https://github.com/awslabs/agent-plugins/issues). When filing an issue, include reproducible steps, the version you are using, and any relevant environment details.
+
+### Code of conduct
+
+This project has adopted the [Amazon Open Source Code of Conduct](https://aws.github.io/code-of-conduct).
+
+### Security issues
+
+Please **do not** file a public GitHub issue for security vulnerabilities. Instead, notify AWS/Amazon Security via the [vulnerability reporting page](https://aws.amazon.com/security/vulnerability-reporting/).
 
 ## Developer guide
 
