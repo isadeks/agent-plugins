@@ -17,7 +17,7 @@ If you're experiencing issues with the Claude Code TUI such as plugins not loadi
 
 #### Complete Reset Procedure
 
-1. **Remove the markerplace**
+1. **Remove the marketplace**
    - Within claude, run `/plugin`
    - Use your right arrow to navigate to the 'Marketplaces' tab
    - Select your marketplace
