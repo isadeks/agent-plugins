@@ -1,3 +1,5 @@
+<!-- This repository is a fork used for testing autonomous coding agents. It is not the official awslabs/agent-plugins repository. -->
+
 # Agent Plugins for AWS
 
 _Read this in other languages: [日本語](README.jp.md)_
