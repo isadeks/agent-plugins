@@ -1,3 +1,5 @@
+<!-- This repository is used for testing autonomous coding agents. -->
+
 # Agent Plugins for AWS
 
 _Read this in other languages: [日本語](README.jp.md)_
