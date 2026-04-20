@@ -136,9 +136,15 @@ export PGAPPNAME
 # Sanitize --command input: reject multiple statements and comment injection.
 # psql -c runs a single command; semicolons would allow statement chaining.
 # This is a defense-in-depth measure — callers should also validate inputs.
-# Limitations: does not handle escaped quotes (\' or ''), dollar-quoted strings
-# ($$...$$), or all edge cases. Use MCP tools for complex queries instead.
+# Limitations: does not handle escaped quotes (\' or '') or all edge cases.
+# Use MCP tools for complex queries instead.
 if [[ -n "$COMMAND" ]]; then
+  # Reject dollar-quoted strings ($$...$$) which bypass the single-quote stripping below.
+  # Dollar-quoting is a PostgreSQL extension that can be used to hide injected statements.
+  if echo "$COMMAND" | grep -q '\$\$'; then
+    echo "Error: Dollar-quoted strings (\$\$) are not allowed in commands." >&2
+    exit 1
+  fi
   # Reject multiple statements (semicolons outside single-quoted string literals)
   # Strip single-quoted strings first, then check for semicolons in the remainder
   stripped=$(echo "$COMMAND" | sed "s/'[^']*'//g")
