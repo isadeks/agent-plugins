@@ -98,6 +98,7 @@ fi
 
 # Execute the command directly (no eval)
 TEMP_FILE=$(mktemp)
+chmod 600 "$TEMP_FILE"
 trap 'rm -f "$TEMP_FILE"' EXIT
 "${CMD[@]}" > "$TEMP_FILE"
 
